@@ -1,1 +1,1 @@
-CLUB DE CIENCIAS
+[Carpeta Club de Ciencias](https://docs.google.com/document/d/11JDGQoOeA6AWsLkJrTzQCLoDFsHw4FXDecu9i39oaBc/edit?usp=sharing)
